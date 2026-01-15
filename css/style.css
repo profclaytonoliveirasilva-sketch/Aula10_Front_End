@@ -1,0 +1,13 @@
+body{
+    background-color: blanchedalmond;
+}
+h1{
+    font-weight: bold;
+}
+.card{
+    border-radius: 12px;
+}
+input[readonly]{
+    background-color: rgb(249, 244, 244);
+    font-weight: bold;
+}
